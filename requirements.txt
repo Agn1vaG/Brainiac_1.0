@@ -1,0 +1,4 @@
+Developed by Agniva Ghosh
+langchain
+streamlit
+openai
